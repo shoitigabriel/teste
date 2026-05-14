@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<archimate:model xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:archimate="http://www.archimatetool.com/archimate" name="(new model)" id="id-f61713babcbc47a49259d7acfe288c76" version="5.0.0">
+  <folder name="Strategy" id="id-9a4d2583e2394a9594770ff6411578ee" type="strategy"/>
+  <folder name="Business" id="id-88071983bbaf4d8fa969748569624b50" type="business"/>
+  <folder name="Application" id="id-bbbb73b5ed3a4838aec970758642ccd0" type="application"/>
+  <folder name="Technology &amp; Physical" id="id-95be9e46322d4f37a0499f5e05992f1d" type="technology"/>
+  <folder name="Motivation" id="id-0de87f255e414eec9fd013a510482bd5" type="motivation">
+    <element xsi:type="archimate:Stakeholder" name="Coordenação do Banco de Leite Lactare" id="id-be372d036454413ea938574d6d2461a4"/>
+    <element xsi:type="archimate:Stakeholder" name="Equipe de Enfermagem e Atendimento" id="id-6cc7bf423bd74bfb9280f9653063dc10"/>
+    <element xsi:type="archimate:Stakeholder" name="Gestão Operacional Eurofarma e Lactare" id="id-ade12b6eeaf34b8c9758d8f23aa671a8"/>
+    <element xsi:type="archimate:Stakeholder" name="Nutrizes Doadoras" id="id-f1f7d4e9a56541d99df743f863e9664d"/>
+    <element xsi:type="archimate:Driver" name="Implementar atendimento omnichannel integrado entre WhatsApp e App Android" id="id-29760b26882849838d2f390bbf30bdf3"/>
+    <element xsi:type="archimate:Driver" name="Automatizar triagem e agendamento de coletas domiciliares" id="id-49df91323d9b4b0eb3e97adc3ce07be3"/>
+    <element xsi:type="archimate:Driver" name="Digitalizar processos burocráticos e documentação médica" id="id-258d7027be6b49ad99a4cfd1bd50898c"/>
+    <element xsi:type="archimate:Driver" name="Desenvolver experiência mobile humanizada para o pós-parto" id="id-0a4cf5b0ba8641068ca9b8f5582707b5"/>
+    <element xsi:type="archimate:Driver" name="Promover engajamento contínuo através de educação e gamificação" id="id-b2cb4487e09f4ee0999118b9f14623cd"/>
+    <element xsi:type="archimate:Driver" name="Estruturar inteligência operacional orientada por dados" id="id-1373269dcfb543218e9fcfdf47aca09e"/>
+    <element xsi:type="archimate:Goal" name="Reduzir barreiras burocráticas na doação de leite humano" id="id-8bf404b78ee740de8165fb37826ef6a1"/>
+    <element xsi:type="archimate:Goal" name="Aumentar adesão e retenção de doadoras" id="id-b3efb8e2ff8540e98eb49f0205a52bd5"/>
+    <element xsi:type="archimate:Goal" name="Centralizar os canais de comunicação e atendimento" id="id-8df420691d2645b7894cdbc6e7cc30bc"/>
+    <element xsi:type="archimate:Goal" name="Melhorar eficiência operacional e rastreabilidade" id="id-944da27f003d4286a51b0203b1b086c3"/>
+    <element xsi:type="archimate:Goal" name="Oferecer acolhimento e suporte contínuo às nutrizes" id="id-80d5da26dc0d4ef5868c019e9a2045cf"/>
+    <element xsi:type="archimate:Goal" name="Apoiar decisões gerenciais através de analytics" id="id-8a9f8a4197ff4aadbb8e6689a01d1615"/>
+  </folder>
+  <folder name="Implementation &amp; Migration" id="id-8a212d6d3ce14b11846fa7a0d5d74da7" type="implementation_migration"/>
+  <folder name="Other" id="id-eb3d39a0c4fd412dba0cabe80266f0b5" type="other"/>
+  <folder name="Relations" id="id-298d7e9a0da346c894eed08a13b5ff14" type="relations"/>
+  <folder name="Views" id="id-4b879129c7444654876e74990ebe866a" type="diagrams">
+    <element xsi:type="archimate:ArchimateDiagramModel" name="Default View" id="id-515d44cfbcce4962b7b01b26523eedc8">
+      <child xsi:type="archimate:DiagramObject" id="id-bfdb99586fa24b37b6397198f0870b77" archimateElement="id-be372d036454413ea938574d6d2461a4">
+        <bounds x="55" y="36" width="120" height="58"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-5b06ea55d78646dfac00cc9c8578b45c" archimateElement="id-6cc7bf423bd74bfb9280f9653063dc10">
+        <bounds x="360" y="36" width="133" height="57"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-966d86ae307e44c78f527df833a7f485" archimateElement="id-ade12b6eeaf34b8c9758d8f23aa671a8">
+        <bounds x="605" y="26" width="120" height="77"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-48351e56ea5148a6980ca6f9889cb069" archimateElement="id-f1f7d4e9a56541d99df743f863e9664d">
+        <bounds x="876" y="38" width="120" height="53"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-82f2d0aceeee4232b16a52d89b773c19" archimateElement="id-29760b26882849838d2f390bbf30bdf3">
+        <bounds x="18" y="132" width="157" height="97"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-c1054609f9f0490e969808efe8f50fd0" archimateElement="id-49df91323d9b4b0eb3e97adc3ce07be3">
+        <bounds x="204" y="144" width="157" height="70"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-dcc281b80fc644f8a18cb84a0d7bc2d1" archimateElement="id-258d7027be6b49ad99a4cfd1bd50898c">
+        <bounds x="396" y="143" width="158" height="76"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-e8344c1742be44a0a49a2ecb6d0dfd21" archimateElement="id-0a4cf5b0ba8641068ca9b8f5582707b5">
+        <bounds x="579" y="145" width="146" height="68"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-b7d7567bf60c473fb4aad3453af1f56a" archimateElement="id-b2cb4487e09f4ee0999118b9f14623cd">
+        <bounds x="744" y="142" width="169" height="73"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-bb3e3d40c4b64187becca9692241ed12" archimateElement="id-1373269dcfb543218e9fcfdf47aca09e">
+        <bounds x="948" y="147" width="162" height="64"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-bd906b651d1f4ea58c3c15d2015148f3" archimateElement="id-8bf404b78ee740de8165fb37826ef6a1">
+        <bounds x="108" y="253" width="148" height="76"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-8d5fb588c46e46bd924fa5b8456d82c0" archimateElement="id-b3efb8e2ff8540e98eb49f0205a52bd5">
+        <bounds x="288" y="261" width="144" height="60"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-32846a56853444b2b3820f86c4a1d892" archimateElement="id-8df420691d2645b7894cdbc6e7cc30bc">
+        <bounds x="468" y="255" width="134" height="72"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-60ba64f2a12e4d7c9e8eceeefe2e77bd" archimateElement="id-944da27f003d4286a51b0203b1b086c3">
+        <bounds x="648" y="253" width="157" height="65"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-ba6d00a28779473caf5948d96e6f8da1" archimateElement="id-80d5da26dc0d4ef5868c019e9a2045cf">
+        <bounds x="852" y="252" width="136" height="68"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-dee7a38a230e443a87f1d729e6a35122" archimateElement="id-8a9f8a4197ff4aadbb8e6689a01d1615">
+        <bounds x="1020" y="255" width="145" height="61"/>
+      </child>
+    </element>
+  </folder>
+</archimate:model>
